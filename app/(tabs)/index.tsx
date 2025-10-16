@@ -24,18 +24,18 @@ interface Mentor {
   firstName: string;
 }
 
-interface Course {
-  id: string;
-  name: string;
-  image: any;
-  category: string;
-  price: string;
-  isOnDiscount: boolean;
-  oldPrice: string;
-  rating: number;
-  numStudents: number;
-  categoryId: string;
-}
+// interface Course {
+//   id: string;
+//   name: string;
+//   image: any;
+//   category: string;
+//   price: string;
+//   isOnDiscount: boolean;
+//   oldPrice: string;
+//   rating: number;
+//   numStudents: number;
+//   categoryId: string;
+// }
 
 interface HomeProps {
   navigation: any;
